@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Activity, ArrowRight, BarChart3, Check, CheckCircle2, ChevronRight, CircleUserRound, ClipboardList, DoorOpen, GraduationCap, LayoutDashboard, LockKeyhole, Plus, ShieldCheck, Users, Vote, X } from "lucide-react";
 
-const API = "http://localhost:5000/api";
+const API = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
 const colors = ["violet", "blue", "amber", "green"];
 
 async function request(path, { token, ...options } = {}) {
